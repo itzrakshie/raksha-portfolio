@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.env*
+.vercel
+.DS_Store
+npm-debug.log*
+# written by "next dev" for AI coding tools
+AGENTS.md
+CLAUDE.md
