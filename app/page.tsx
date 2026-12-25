@@ -44,7 +44,7 @@ export default function Home() {
           <div className="relative mx-auto mt-[9svh] min-h-0 w-full max-w-2xl flex-1"><Particles /></div>
           <div className="relative border-t-2 border-night bg-paper px-5 py-4 text-center text-night">
             <p className="font-display text-2xl font-extrabold sm:text-4xl">Engineer by profession. Curious by default.</p>
-            <p className="mt-1">Tap my face. It can take it.</p>
+            <p className="mt-1">Tap the dots and watch them scatter.</p>
           </div>
         </section>
 
