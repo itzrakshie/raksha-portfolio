@@ -52,7 +52,7 @@ export default function Home() {
           <h2 className={h2}>I break things to see how they work.</h2>
           <div className="space-y-4 text-lg leading-relaxed">
             <p>I’m Raksha. I build backend and distributed systems, play with cloud infrastructure and applied AI, and occasionally turn random thoughts into actual products.</p>
-            <p>I study Information Science and Engineering at Nitte Meenakshi Institute of Technology, Bangalore (CGPA 9.55/10). I’m also president of NMIT HackLeague and Bangalore chapter coordinator for Aspire Institute.</p>
+            <p>I study Information Science and Engineering at Nitte Meenakshi Institute of Technology, Bangalore (CGPA 9.55/10). I’m a former president of NMIT HackLeague and Bangalore chapter coordinator for Aspire Institute.</p>
             <p className="inline-block -rotate-2 rounded-full bg-mint px-4 py-2 font-semibold text-night">Open to relevant opportunities</p>
           </div>
         </section>
